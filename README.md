@@ -13,6 +13,7 @@ They are stored with their outputs, so the figures can be read here on GitHub wi
 | Notebook | Contents | |
 |---|---|---|
 | [`spin_dynamics_ase.ipynb`](spin_dynamics_ase.ipynb) | Atomistic spin dynamics of bcc Fe with ASE structures: Larmor precession, a domain wall, magnetisation versus temperature | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dy8656/cahmd_notebook_tutorials/blob/main/spin_dynamics_ase.ipynb) |
+| [`lmto_scf_bcc_Fe.ipynb`](lmto_scf_bcc_Fe.ipynb) | Electronic structure of bcc Fe with the TB-LMTO-ASA code `CahmdLMTO.x`: self-consistency from free atoms, equation of state, spin-split bands and DOS, k-point convergence | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dy8656/cahmd_notebook_tutorials/blob/main/lmto_scf_bcc_Fe.ipynb) |
 
 ## Getting Cahmd
 
